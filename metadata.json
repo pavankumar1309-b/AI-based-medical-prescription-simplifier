@@ -1,0 +1,14 @@
+{
+  "name": "AI-Based Medical Prescription Simplifier",
+  "description": "A comprehensive healthcare companion that uses AI to simplify complex doctor prescriptions into easy-to-understand language, extracts medicine details using OCR, and provides dosage guides with voice output.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered OCR",
+    "Medical Simplification",
+    "Voice Synthesis",
+    "PDF Reporting"
+  ]
+}
